@@ -1,1 +1,1 @@
-Welcome to the X1Plus-RU wiki!
+Добро пожаловать X1Plus-RU WIKI!
